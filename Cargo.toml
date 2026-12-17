@@ -1,0 +1,23 @@
+[package]
+name="HappRS"
+version="0.3.1"
+edition="2021"
+[dependencies]
+windows-sys={version="0.61.2",features=["Win32_NetworkManagement_IpHelper","Win32_NetworkManagement_Ndis","Win32_Networking_WinSock"]}
+wry="0.58"
+tao="0.38"
+url="2"
+serde_json="1"
+winreg="0.56"
+flate2='1'
+[build-dependencies]
+tauri-winres='0.3'
+[profile.dev]
+debug=0
+
+
+
+
+[[bin]]
+name = "HappRS"
+path = "main.rs"

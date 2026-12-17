@@ -1,0 +1,7 @@
+/target/
+*.exe
+*.dat
+*.tmp
+*.pdb
+*.log
+/WebView/
